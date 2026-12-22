@@ -1,20 +1,28 @@
-# FocusFlow — Task Manager
+# FocusFlow - Task Manager
 
-A responsive task manager built with vanilla HTML, CSS and JavaScript.
+A task manager that runs entirely in the browser: no build step, no backend, no framework. Tasks and the chosen theme are saved in localStorage.
 
-## Run it
-1. Extract the ZIP file.
-2. Open `index.html` in your browser.
-3. Add tasks — your tasks and selected theme are saved in the browser using LocalStorage.
+**Live demo:** https://amr-said-dev.github.io/focusflow-task-manager/
 
 ## Features
+
 - Add, edit, delete and complete tasks
 - Work, Personal, Study and Other categories
-- Low, Medium and High priorities
+- Low, Medium and High priority
 - Optional due dates with overdue labels
-- Search, category filters, task views and sorting
-- Dashboard statistics and completion progress
-- Light and dark themes (theme preference is saved)
-- Responsive layout for desktop, tablet and mobile
+- Search, category filters, views and sorting
+- Dashboard stats and completion progress
+- Light and dark theme, remembered per device
+- Responsive from phone to desktop
 
-No build tools or frameworks are required. Google Fonts are loaded from the internet; the app itself works without them using fallback fonts.
+## Built with
+
+HTML, CSS, vanilla JavaScript (ES6), localStorage, Google Fonts.
+
+## Run it
+
+Open `index.html`, or serve the folder with `python -m http.server`.
+
+## Next
+
+Rebuilding the same app in React to compare the two approaches.
